@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TreinoJenner.API/TreinoJenner.API.csproj" />
+  <Project Path="TreinoJenner.Common/TreinoJenner.Common.csproj" />
+  <Project Path="TreinoJenner.Data/TreinoJenner.Data.csproj" />
+  <Project Path="TreinoJenner.Tests/TreinoJenner.Tests.csproj" />
+</Solution>
